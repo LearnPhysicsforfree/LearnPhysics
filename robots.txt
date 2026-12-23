@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://physicslearn.github.io/LearnPhysics/sitemap.xml
+Sitemap: https://learnphysicsforfree.physicslearnit.workers.dev/sitemap.xml
