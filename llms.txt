@@ -1,0 +1,96 @@
+# LearnPhysics
+
+> Free physics lessons with diagrams, worked examples and quizzes, from beginner to university level.
+
+## Beginner
+- [Matter and density](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-matter): Everything around you is matter. Matter has mass and takes up space.
+- [Speed and distance](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-speed): Speed tells you how far something travels in each unit of time.
+- [Pushes and pulls](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-push): A force is a push or a pull. It can change an object's speed, direction or shape.
+- [Forms of energy](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-forms): Energy is the ability to do work. It is measured in joules.
+- [Simple circuits](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-simple): Electric current needs a complete loop to flow.
+- [Light and sound basics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-senses): Light lets us see and sound lets us hear. Both travel as waves.
+- [Measurement](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-measure): Physics starts with measuring carefully and writing the right unit.
+- [Simple machines](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-machines): Simple machines make jobs easier by changing the size or direction of a force.
+- [Hot and cold](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-warmth): A thermometer tells us how hot something is.
+- [Magnets](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-magnets): Magnets attract some metals and have two poles.
+- [Earth and space](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-space): The Sun, Earth and Moon move in regular patterns that give us days, years and lunar phases.
+
+## Intermediate
+- [Units and vectors](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-units): Physics measures quantities. A scalar has size only (mass, time, speed, energy). A vector has size and directi
+- [Motion in a straight line](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-motion): Kinematics describes motion. Velocity is the rate of change of displacement, and acceleration is the rate of c
+- [Projectile motion](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-projectile): A projectile moves under gravity alone. Its horizontal and vertical motions are independent.
+- [Newton's laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-forces): Forces change motion. Newton's three laws connect force and acceleration.
+- [Work, energy and power](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-energy): Work transfers energy. Energy is never created or destroyed, only changed from one form to another.
+- [Momentum and collisions](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-momentum): Momentum is mass times velocity. In a closed system with no external force, total momentum is conserved.
+- [Circular motion and gravity](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-gravity): Moving in a circle means changing direction, so there is acceleration toward the centre even at constant speed
+- [Heat and temperature](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-heat): Temperature reflects the average kinetic energy of particles. Heat is energy moving from hotter to colder.
+- [Waves and sound](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-waves): A wave carries energy without carrying matter along with it.
+- [Reflection, refraction and lenses](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-optics): Light changes direction when it reflects, or when it crosses into a material where its speed differs.
+- [Charge and electric fields](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-charge): Charge comes in two kinds. Like charges repel and unlike charges attract.
+- [Electric circuits](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-circuits): Current is the flow of charge. A potential difference drives it and resistance opposes it.
+- [Kirchhoff's laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-kirchhoff): Two rules that solve circuits too complex for Ohm's law alone.
+- [Magnetism and induction](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-magnet): Moving charges make magnetic fields, and a changing magnetic flux induces a voltage.
+- [Photons and the atom](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-modern): Light carries energy in packets called photons, and atoms have discrete energy levels.
+- [Elasticity and springs](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-hooke): Springs stretch in proportion to the force, up to a limit.
+- [Interference and diffraction](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-interference): When waves meet they add, and when they pass gaps they spread.
+- [Gas laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-gases): The pressure, volume and temperature of a gas are linked.
+- [Electromagnetic spectrum](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-emspec): Radio waves, light and X-rays are the same kind of wave with different frequencies.
+- [Nuclear physics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-nuclear): The nucleus stores enormous energy, released by fission and fusion.
+- [Semiconductors and electronics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-semicond): Semiconductors conduct between metals and insulators, and run modern electronics.
+- [Joule's law of heating](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-joule): Current in a resistor produces heat.
+- [Doppler effect](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-doppler): Motion between source and observer changes the frequency received.
+- [Avogadro's and Dalton's laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-avogadro): Counting particles in moles and adding gas pressures.
+- [Bohr model and Pauli principle](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-atommodels): Rules for where electrons can be in an atom.
+- [Wheatstone bridge](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-wheatstone): A circuit that finds an unknown resistance by balancing.
+- [Galvanometer, ammeter and voltmeter](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-galvano): How a coil in a magnetic field detects current, and how it is adapted to measure current and voltage.
+- [Laser](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-laser): A laser makes a narrow, single-colour, in-step beam by stimulated emission.
+- [Surface tension and capillarity](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-surface): The surface of a liquid acts like a stretched skin.
+- [Equilibrium and centre of gravity](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-equilibrium): An object stays at rest when forces and turning effects both balance.
+- [Prism and dispersion](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-prism): A prism bends light twice and spreads white light into colours.
+- [The eye, microscope and telescope](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-instruments): Lenses help us see tiny things and distant things.
+- [Thermal expansion](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-thermexp): Why solids, liquids and gases change size when heated, and how engineers plan for it.
+- [Resistivity, EMF and the potentiometer](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-emf): What decides a wire's resistance, why a battery's voltage drops under load, and how to measure an EMF exactly.
+- [Rutherford's atom, mass defect and binding energy](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-rutherford): How scattering revealed the nucleus, and how missing mass becomes the energy that holds it together.
+- [Diodes, transistors and logic gates](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-electronics): The building blocks of every phone and computer.
+- [Spherical mirrors: concave and convex](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-mirrors): How curved mirrors form images and how to find them with the mirror equation.
+- [Sound intensity and decibels](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-decibel): How loud a sound is, why the scale is logarithmic, and how loudness falls with distance.
+- [Escape velocity and satellites](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-escape): How fast you must go to leave a planet, and how satellites stay in orbit.
+- [Stress, strain and Young's modulus](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-stress): How stiff a material is, and how much a wire stretches under load.
+- [Force on a conductor and Fleming's rules](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-fleming): How a current-carrying wire is pushed in a magnetic field, and which hand tells you the direction.
+
+## Advanced
+- [Rotation and torque](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-rotation): Rotational motion has its own versions of force, mass and acceleration.
+- [Oscillations](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-shm): Simple harmonic motion happens when the restoring force is proportional to displacement.
+- [Fluids and pressure](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-fluids): Fluids are liquids and gases. They push on every surface they touch.
+- [Thermodynamics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-thermo): Thermodynamics links heat, work and internal energy, and limits what engines can do.
+- [AC circuits and capacitors](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-ac): Alternating current reverses direction periodically. Capacitors store charge and energy.
+- [Special relativity](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-relativity): The laws of physics are the same in all inertial frames, and light in vacuum has the same speed for every iner
+- [Quantum basics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-quanta): At atomic scales, particles show wave behaviour and results are predicted as probabilities.
+- [Electric potential and Gauss's law](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-efield): Flux and potential give powerful ways to handle electric fields.
+- [Orbits and Kepler's laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-orbits): Gravity explains how planets and satellites move.
+- [Ampère and Biot–Savart laws](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-ampere): How currents create magnetic fields.
+- [Polarisation: Malus and Brewster](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-polarisation): Light can be restricted to one direction of vibration.
+- [Thermal radiation and cooling](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-radiation): Hot bodies radiate, and Stefan, Wien and Newton describe how.
+- [Viscosity and Stokes' law](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-viscosity): Fluids resist motion through them.
+- [Hubble's law](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-hubble): Distant galaxies recede faster the farther they are.
+- [Self and mutual induction, generator and motor](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-induction): Changing current in one coil induces a voltage in itself or a neighbour, which is how generators and transform
+- [RLC circuits and resonance](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-rlc): A resistor, inductor and capacitor in series respond strongly at one frequency.
+- [Compton effect](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-compton): X-rays scattered by electrons come out with a longer wavelength, which shows that photons carry momentum.
+- [X-rays and atomic spectra](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-xray): Fast electrons hitting a metal make X-rays, and atoms give out or absorb light only at fixed wavelengths.
+- [Photoelectric effect: work function and stopping potential](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-photo): How light knocks electrons out of metal, and why Einstein's photon idea beat wave theory.
+- [Cathode rays, Thomson's e/m and Millikan's experiment](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-cathode): How scientists found the electron, measured its charge-to-mass ratio, and showed that charge comes in units.
+- [Diffraction grating and thin films](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-grating): How many narrow slits split light into sharp spectra, and why soap bubbles show colours.
+- [Fluid flow: Torricelli, Poiseuille and Reynolds](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-flow): How fast liquid leaves a tank, how pipes limit flow, and when flow turns turbulent.
+- [Hall effect, mass spectrometer and cyclotron](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-hall): What a magnetic field does to moving charges, and the instruments built on it.
+- [AC power, transformers and eddy currents](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-acpower): RMS values, power factor, how transformers change voltage, and how to cut energy loss in cores.
+
+## Masters
+- [Lagrangian mechanics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-lagrange): Motion follows from a single function, L = T − V. The actual path makes the action stationary. You need calcul
+- [Hamiltonian mechanics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-hamilton): The Hamiltonian describes a system in phase space, using coordinates and momenta.
+- [Maxwell's equations](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-maxwell): Four equations describe classical electric and magnetic fields and predict light as an electromagnetic wave.
+- [Quantum mechanics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-qm): A state is described by a wave function. Observables are Hermitian operators.
+- [Statistical mechanics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-statmech): Thermal behaviour follows from counting the microscopic states of many particles.
+- [General relativity](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-genrel): Gravity is described as the curvature of spacetime.
+- [Particle physics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-particle): The Standard Model lists the known elementary particles and three of the four interactions.
+- [Solid state physics](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-solid): Crystal structure and electron bands explain how solids behave.
+- [Heisenberg's uncertainty principle](https://learnphysicsforfree.physicslearnit.workers.dev/lesson-heisenberg): Why nature forbids knowing position and momentum exactly at the same time.
